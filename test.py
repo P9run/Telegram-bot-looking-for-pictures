@@ -6,7 +6,7 @@ import asyncio
 import requests
 from aiogram.types import ReplyKeyboardRemove, ReplyKeyboardMarkup, KeyboardButton
 
-TOKEN = '8033754008:AAHliH-FTBLu4x1wpMLKx751Ol0iZlnvQx8'
+TOKEN = 'your_token'
 
 bot = aiogram.Bot(token=TOKEN)
 dp = aiogram.Dispatcher(bot=bot)
@@ -22,8 +22,8 @@ async def Request_user(message: aiogram.types.Message):
     await message.answer(random.sample(images, 1) [0])
 
 def search(q):
-    api_key = 'AIzaSyANaq5A5jLePvq9y24wC8UOC_yldLHEdJ8'
-    cx = 'c742fcf74fb2d44bd'
+    api_key = 'your_api'
+    cx = 'your_cx'
     params = {'q': f'{q}', 'num': 10, 'searchType': 'image', 'key': api_key, 'cx': cx, 'imgSize': 'large'}
 
     response = requests.get("https://www.googleapis.com/customsearch/v1", params=params)
